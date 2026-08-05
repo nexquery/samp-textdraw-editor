@@ -8,469 +8,469 @@
 ###############################################
 
 [Dil Secimi]
-.editor_dil     = ÄãÑ¡ÔñµÄÓïÑÔÊÇÖĞÎÄ
+.editor_dil     = ä½ é€‰æ‹©çš„è¯­è¨€æ˜¯ä¸­æ–‡
 
 [Kisayollar]
 .kisayollar     = Usage:   [Arrow keys],   [SPACE key],   [N key],   [ENTER key]
 
 [Calisma Ortami]
-.co_baslik      = Äú¸üÏ²»¶Ê²Ã´£¿
-.co_icerik_1    = ÑÕÉ«±³¾°
-.co_icerik_2    = Éú³ÉÍæ¼Ò
-.co_buton_1     = Ñ¡Ôñ
-.co_mesaj_1     = ÄúÑ¡ÔñÁËÑÕÉ«±³¾°¡£Èç¹ûÄúµÄÊó±êÏûÊ§£¬ÇëÊ¹ÓÃÃüÁî {45aaf2}/mouse
-.co_mesaj_2     = ÄúÑ¡ÔñÁËÉú³ÉÍæ¼Ò¡£Èç¹ûÄúµÄÊó±êÏûÊ§£¬ÇëÊ¹ÓÃÃüÁî {45aaf2}/mouse
+.co_baslik      = æ‚¨æ›´å–œæ¬¢ä»€ä¹ˆï¼Ÿ
+.co_icerik_1    = é¢œè‰²èƒŒæ™¯
+.co_icerik_2    = ç”Ÿæˆç©å®¶
+.co_buton_1     = é€‰æ‹©
+.co_mesaj_1     = æ‚¨é€‰æ‹©äº†é¢œè‰²èƒŒæ™¯ã€‚å¦‚æœæ‚¨çš„é¼ æ ‡æ¶ˆå¤±ï¼Œè¯·ä½¿ç”¨å‘½ä»¤ {45aaf2}/mouse
+.co_mesaj_2     = æ‚¨é€‰æ‹©äº†ç”Ÿæˆç©å®¶ã€‚å¦‚æœæ‚¨çš„é¼ æ ‡æ¶ˆå¤±ï¼Œè¯·ä½¿ç”¨å‘½ä»¤ {45aaf2}/mouse
 
 [Sayfaya Git]
-.sayfa_baslik   = Ç°ÍùÒ³Ãæ
-.sayfa_icerik   = {FFFFFF}Ò³Ãæ±àºÅÓ¦ÔÚ {ff7979}1 {FFFFFF}ºÍ {ff7979}#d Ö®¼ä
-.sayfa_btn1     = ÏÂÒ»Ò³
-.sayfa_btn2     = ÉÏÒ»Ò³
-.sayfa_hata     = Ò³Ãæ±àºÅ²»ÕıÈ·¡£
+.sayfa_baslik   = å‰å¾€é¡µé¢
+.sayfa_icerik   = {FFFFFF}é¡µé¢ç¼–å·åº”åœ¨ {ff7979}1 {FFFFFF}å’Œ {ff7979}#d ä¹‹é—´
+.sayfa_btn1     = ä¸‹ä¸€é¡µ
+.sayfa_btn2     = ä¸Šä¸€é¡µ
+.sayfa_hata     = é¡µé¢ç¼–å·ä¸æ­£ç¡®ã€‚
 
 [Indexleri Yeniden S?rala]
-.iys_baslik     = ÖØĞÂÅÅĞòË÷Òı
-.iys_icerik_1   = {ffffff}Èç¹ûÄúµÄË÷ÒıÏñ {f1c40f}"0, 1, 2, 4"£¬½«»á±»ÖØĞÂÅÅĞòÎª {f1c40f}"0, 1, 2, 3"
-.iys_icerik_2   = {e74c3c}¾¯¸æ£º{ffffff}Õâ½«É¾³ı³·ÏúºÍÖØ×öÊı¾İ¡£ÄúÈ·¶¨ÒªÖ´ĞĞ´Ë²Ù×÷Âğ£¿
-.iys_buton_1    = ÊÇ
-.iys_buton_2    = ·ñ
-.iys_bilgi      = Ë÷ÒıÒÑÖØĞÂÅÅĞò¡£Ñ¡ÔñÒ»¸öÎÄ±¾»æÖÆÀ´±à¼­ÄúµÄÎÄ±¾»æÖÆ¡£
+.iys_baslik     = é‡æ–°æ’åºç´¢å¼•
+.iys_icerik_1   = {ffffff}å¦‚æœæ‚¨çš„ç´¢å¼•åƒ {f1c40f}"0, 1, 2, 4"ï¼Œå°†ä¼šè¢«é‡æ–°æ’åºä¸º {f1c40f}"0, 1, 2, 3"
+.iys_icerik_2   = {e74c3c}è­¦å‘Šï¼š{ffffff}è¿™å°†åˆ é™¤æ’¤é”€å’Œé‡åšæ•°æ®ã€‚æ‚¨ç¡®å®šè¦æ‰§è¡Œæ­¤æ“ä½œå—ï¼Ÿ
+.iys_buton_1    = æ˜¯
+.iys_buton_2    = å¦
+.iys_bilgi      = ç´¢å¼•å·²é‡æ–°æ’åºã€‚é€‰æ‹©ä¸€ä¸ªæ–‡æœ¬ç»˜åˆ¶æ¥ç¼–è¾‘æ‚¨çš„æ–‡æœ¬ç»˜åˆ¶ã€‚
 
 [Proje]
-.proje_baslik   = ÏîÄ¿²Ëµ¥
-.proje_icerik_1 = ĞÂ½¨ÏîÄ¿
-.proje_icerik_2 = ¼ÓÔØÏîÄ¿
-.proje_icerik_3 = µ¼ÈëÎÄ±¾»æÖÆ
-.proje_icerik_4 = µ¼³öÎÄ±¾»æÖÆ
-.proje_icerik_5 = ¹Ø±ÕÏîÄ¿
-.proje_buton_1  = Ñ¡Ôñ
-.proje_buton_2  = ¹Ø±Õ
+.proje_baslik   = é¡¹ç›®èœå•
+.proje_icerik_1 = æ–°å»ºé¡¹ç›®
+.proje_icerik_2 = åŠ è½½é¡¹ç›®
+.proje_icerik_3 = å¯¼å…¥æ–‡æœ¬ç»˜åˆ¶
+.proje_icerik_4 = å¯¼å‡ºæ–‡æœ¬ç»˜åˆ¶
+.proje_icerik_5 = å…³é—­é¡¹ç›®
+.proje_buton_1  = é€‰æ‹©
+.proje_buton_2  = å…³é—­
 
 [Proje Olustur]
-.po_baslik      = ĞÂ½¨ÏîÄ¿
-.po_metin       = {ffffff}ÇëÊäÈëÒª´´½¨µÄÏîÄ¿Ãû³Æ£º
-.po_buton_1     = ´´½¨
-.po_buton_2     = ·µ»Ø
-.po_hata_1      = ÄúÎ´Ö¸¶¨ÏîÄ¿Ãû³Æ¡£
-.po_hata_2      = ÏîÄ¿Ãû³ÆÌ«³¤¡£
-.po_hata_3      = ÏîÄ¿Ãû³ÆÖĞÓĞÎŞĞ§×Ö·û¡£
-.po_hata_4      = ÒÑ¾­´æÔÚÒ»¸öÍ¬ÃûÏîÄ¿¡£
-.po_hata_5      = Òª´´½¨ĞÂÏîÄ¿£¬ÇëÏÈ¹Ø±ÕÏÖÓĞÏîÄ¿¡£
-.po_bilgi_1     = ÏîÄ¿ "#s" {FFFFFF}ÒÑ´´½¨¡£
+.po_baslik      = æ–°å»ºé¡¹ç›®
+.po_metin       = {ffffff}è¯·è¾“å…¥è¦åˆ›å»ºçš„é¡¹ç›®åç§°ï¼š
+.po_buton_1     = åˆ›å»º
+.po_buton_2     = è¿”å›
+.po_hata_1      = æ‚¨æœªæŒ‡å®šé¡¹ç›®åç§°ã€‚
+.po_hata_2      = é¡¹ç›®åç§°å¤ªé•¿ã€‚
+.po_hata_3      = é¡¹ç›®åç§°ä¸­æœ‰æ— æ•ˆå­—ç¬¦ã€‚
+.po_hata_4      = å·²ç»å­˜åœ¨ä¸€ä¸ªåŒåé¡¹ç›®ã€‚
+.po_hata_5      = è¦åˆ›å»ºæ–°é¡¹ç›®ï¼Œè¯·å…ˆå…³é—­ç°æœ‰é¡¹ç›®ã€‚
+.po_bilgi_1     = é¡¹ç›® "#s" {FFFFFF}å·²åˆ›å»ºã€‚
 
 [Projeler]
-.pler_baslik    = ÏîÄ¿ [#d / #d]
-.pler_icerik_1  = ÏîÄ¿Ãû³Æ
-.pler_icerik_2  = ´´½¨ÈÕÆÚ
-.pler_icerik_3  = Ç°ÍùÒ³Ãæ
-.pler_buton_1   = Ñ¡Ôñ
-.pler_buton_2   = ·µ»Ø
-.pler_hata      = Î´ÕÒµ½ÏîÄ¿¡£
+.pler_baslik    = é¡¹ç›® [#d / #d]
+.pler_icerik_1  = é¡¹ç›®åç§°
+.pler_icerik_2  = åˆ›å»ºæ—¥æœŸ
+.pler_icerik_3  = å‰å¾€é¡µé¢
+.pler_buton_1   = é€‰æ‹©
+.pler_buton_2   = è¿”å›
+.pler_hata      = æœªæ‰¾åˆ°é¡¹ç›®ã€‚
 
 [Proje Islemi]
-.pi_baslik      = Ñ¡Ïî
-.pi_icerik_1    = ¼ÓÔØÏîÄ¿
-.pi_icerik_2    = É¾³ıÏîÄ¿
-.pi_buton_1     = Ñ¡Ôñ
-.pi_buton_2     = ·µ»Ø
-.pi_hata_1      = ´ËÏîÄ¿ÒÑ¼ÓÔØ¡£
-.pi_hata_2      = Òª¼ÓÔØĞÂÏîÄ¿£¬ÇëÏÈ¹Ø±ÕÏÖÓĞÏîÄ¿¡£
-.pi_hata_3      = ÓÉÓÚÎ´ÕÒµ½Êı¾İ¿âÎÄ¼ş£¬ÏîÄ¿ÎŞ·¨¼ÓÔØ¡£
-.pi_bilgi       = ÏîÄ¿ "#s" {FFFFFF}ÒÑ¼ÓÔØ¡£[È«¾ÖTD£º#d£¬Íæ¼ÒTD£º#d£¬×Ü¼Æ£º#d]
-.pi_uyari_bslk  = É¾³ıÏîÄ¿
-.pi_uyari_icrk  = {FFFFFF}ÄúÈ·¶¨ÒªÉ¾³ı´ËÏîÄ¿Âğ£¿
-.pi_uyari_btn1  = ÊÇ
-.pi_uyari_btn2  = ·ñ
-.pi_uyari_bilgi = ÏîÄ¿ "#s" ÒÑÉ¾³ı¡£
-.pi_uyari_hata  = ÄúĞèÒªÏÈ¹Ø±ÕÏîÄ¿¡£
+.pi_baslik      = é€‰é¡¹
+.pi_icerik_1    = åŠ è½½é¡¹ç›®
+.pi_icerik_2    = åˆ é™¤é¡¹ç›®
+.pi_buton_1     = é€‰æ‹©
+.pi_buton_2     = è¿”å›
+.pi_hata_1      = æ­¤é¡¹ç›®å·²åŠ è½½ã€‚
+.pi_hata_2      = è¦åŠ è½½æ–°é¡¹ç›®ï¼Œè¯·å…ˆå…³é—­ç°æœ‰é¡¹ç›®ã€‚
+.pi_hata_3      = ç”±äºæœªæ‰¾åˆ°æ•°æ®åº“æ–‡ä»¶ï¼Œé¡¹ç›®æ— æ³•åŠ è½½ã€‚
+.pi_bilgi       = é¡¹ç›® "#s" {FFFFFF}å·²åŠ è½½ã€‚[å…¨å±€TDï¼š#dï¼Œç©å®¶TDï¼š#dï¼Œæ€»è®¡ï¼š#d]
+.pi_uyari_bslk  = åˆ é™¤é¡¹ç›®
+.pi_uyari_icrk  = {FFFFFF}æ‚¨ç¡®å®šè¦åˆ é™¤æ­¤é¡¹ç›®å—ï¼Ÿ
+.pi_uyari_btn1  = æ˜¯
+.pi_uyari_btn2  = å¦
+.pi_uyari_bilgi = é¡¹ç›® "#s" å·²åˆ é™¤ã€‚
+.pi_uyari_hata  = æ‚¨éœ€è¦å…ˆå…³é—­é¡¹ç›®ã€‚
 
 [Ice Aktar]
-.ia_baslik      = µ¼Èë
-.ia_icerik_1    = {FFFFFF}ÇëÊäÈëÒªµ¼ÈëµÄÎÄ¼şÃû¡£
-.ia_icerik_2    = {badc58}ÀıÈç£º{FFFFFF}phone.txt
-.ia_btn1        = µ¼Èë
-.ia_btn2        = ·µ»Ø
-.ia_hata_1      = ÄúĞèÒª´´½¨ÏîÄ¿ºó²ÅÄÜµ¼ÈëÎÄ±¾»æÖÆ¡£
-.ia_hata_2      = ÄúÎ´ÊäÈëÒªµ¼ÈëµÄÎÄ¼şÃû¡£
-.ia_hata_3      = Î´ÕÒµ½ÃûÎª "#s" µÄÎÄ¼ş¡£
-.ia_hata_4      = ÓÉÓÚ´ïµ½ÎÄ±¾»æÖÆÏŞÖÆ£¬µ¼ÈëÖĞ¶Ï¡£
-.ia_hata_5      = Î´ÕÒµ½ÒªÌí¼ÓµÄÎÄ±¾»æÖÆ¡£
-.ia_bilgi       = ÎÄ¼ş "#s" ÒÑµ¼Èë¡£[È«¾ÖTD£º#d£¬Íæ¼ÒTD£º#d£¬×Ü¼Æ£º#d]
+.ia_baslik      = å¯¼å…¥
+.ia_icerik_1    = {FFFFFF}è¯·è¾“å…¥è¦å¯¼å…¥çš„æ–‡ä»¶åã€‚
+.ia_icerik_2    = {badc58}ä¾‹å¦‚ï¼š{FFFFFF}phone.txt
+.ia_btn1        = å¯¼å…¥
+.ia_btn2        = è¿”å›
+.ia_hata_1      = æ‚¨éœ€è¦åˆ›å»ºé¡¹ç›®åæ‰èƒ½å¯¼å…¥æ–‡æœ¬ç»˜åˆ¶ã€‚
+.ia_hata_2      = æ‚¨æœªè¾“å…¥è¦å¯¼å…¥çš„æ–‡ä»¶åã€‚
+.ia_hata_3      = æœªæ‰¾åˆ°åä¸º "#s" çš„æ–‡ä»¶ã€‚
+.ia_hata_4      = ç”±äºè¾¾åˆ°æ–‡æœ¬ç»˜åˆ¶é™åˆ¶ï¼Œå¯¼å…¥ä¸­æ–­ã€‚
+.ia_hata_5      = æœªæ‰¾åˆ°è¦æ·»åŠ çš„æ–‡æœ¬ç»˜åˆ¶ã€‚
+.ia_bilgi       = æ–‡ä»¶ "#s" å·²å¯¼å…¥ã€‚[å…¨å±€TDï¼š#dï¼Œç©å®¶TDï¼š#dï¼Œæ€»è®¡ï¼š#d]
 
 [Disa Aktar]
-.da_baslik      = µ¼³ö
-.da_icerik_1    = {FFFFFF}ÇëÊäÈëÒªµ¼³öµÄÎÄ¼şÃû¡£
-.da_icerik_2    = Èç¹ûÄúÎ´Ö¸¶¨ÎÄ¼şÃû£¬Êä³ö½«Îª "#s.txt"¡£
-.da_btn1        = µ¼³ö
-.da_btn2        = ·µ»Ø
-.da_hata        = ÄúÎ´´´½¨ÈÎºÎÎÄ±¾»æÖÆ¡£
-.da_hata2       = Äú±ØĞë´´½¨»ò¼ÓÔØÏîÄ¿²ÅÄÜ½øĞĞµ¼³ö¡£
-.da_bilgi       = ÏîÄ¿ "#s.txt" ÒÑµ¼³ö¡£[È«¾ÖTD£º#d£¬Íæ¼ÒTD£º#d£¬×Ü¼Æ£º#d]
+.da_baslik      = å¯¼å‡º
+.da_icerik_1    = {FFFFFF}è¯·è¾“å…¥è¦å¯¼å‡ºçš„æ–‡ä»¶åã€‚
+.da_icerik_2    = å¦‚æœæ‚¨æœªæŒ‡å®šæ–‡ä»¶åï¼Œè¾“å‡ºå°†ä¸º "#s.txt"ã€‚
+.da_btn1        = å¯¼å‡º
+.da_btn2        = è¿”å›
+.da_hata        = æ‚¨æœªåˆ›å»ºä»»ä½•æ–‡æœ¬ç»˜åˆ¶ã€‚
+.da_hata2       = æ‚¨å¿…é¡»åˆ›å»ºæˆ–åŠ è½½é¡¹ç›®æ‰èƒ½è¿›è¡Œå¯¼å‡ºã€‚
+.da_bilgi       = é¡¹ç›® "#s.txt" å·²å¯¼å‡ºã€‚[å…¨å±€TDï¼š#dï¼Œç©å®¶TDï¼š#dï¼Œæ€»è®¡ï¼š#d]
 
 [Projeyi Close]
-.pk_hata        = Òª¹Ø±ÕÏîÄ¿£¬Äú±ØĞëÏÈ¼ÓÔØÒ»¸öÏîÄ¿¡£
-.pk_bilgi       = ÏîÄ¿ #s ÒÑ³É¹¦¹Ø±Õ¡£
+.pk_hata        = è¦å…³é—­é¡¹ç›®ï¼Œæ‚¨å¿…é¡»å…ˆåŠ è½½ä¸€ä¸ªé¡¹ç›®ã€‚
+.pk_bilgi       = é¡¹ç›® #s å·²æˆåŠŸå…³é—­ã€‚
 
 [Ayarlar]
-.ayar_baslik    = ÉèÖÃ
+.ayar_baslik    = è®¾ç½®
 .ayar_header_1  = #
-.ayar_header_2  = Öµ
-.ayar_icerik_1  = Ğ¡Ê±
-.ayar_icerik_2  = HUD Î»ÖÃ
-.ayar_icerik_3  = È«¾Ö TD Ä¬ÈÏÃû³Æ
-.ayar_icerik_4  = Íæ¼Ò TD Ä¬ÈÏÃû³Æ
-.ayar_buton1    = Ñ¡Ôñ
-.ayar_buton2    = ¹Ø±Õ
+.ayar_header_2  = å€¼
+.ayar_icerik_1  = å°æ—¶
+.ayar_icerik_2  = HUD ä½ç½®
+.ayar_icerik_3  = å…¨å±€ TD é»˜è®¤åç§°
+.ayar_icerik_4  = ç©å®¶ TD é»˜è®¤åç§°
+.ayar_buton1    = é€‰æ‹©
+.ayar_buton2    = å…³é—­
 
 [Saat]
-.saat_baslik    = Ğ¡Ê±
-.saat_buton1    = Ñ¡Ôñ
-.saat_buton2    = ·µ»Ø
-.saat_bilgi     = ÓÎÏ·ÄÚÊ±¼äÉè¶¨Îª #02d:00¡£
+.saat_baslik    = å°æ—¶
+.saat_buton1    = é€‰æ‹©
+.saat_buton2    = è¿”å›
+.saat_bilgi     = æ¸¸æˆå†…æ—¶é—´è®¾å®šä¸º #02d:00ã€‚
 
 [Hud Konumu]
-.hkonum_bilgi   = HUD Î»ÖÃÒÑ³É¹¦¸ü¸Ä¡£
+.hkonum_bilgi   = HUD ä½ç½®å·²æˆåŠŸæ›´æ”¹ã€‚
 
 [Degisken - Global | Player]
-.dg_baslik      = Ä¬ÈÏ±äÁ¿Ãû³Æ
-.dg_icerik_1    = {FFFFFF}Ö¸¶¨µ¼³öÏîÄ¿Ê±½«½ÓÊÕµ½µÄÊä³ö±äÁ¿Ãû³Æ¡£
-.dg_icerik_2    = {FFFFFF}½«ÆÁÄ»Áô¿ÕÒÔÉèÖÃÄ¬ÈÏ±äÁ¿Ãû³Æ¡£
-.dg_buton1      = ¸ü¸Ä
-.dg_buton2      = ·µ»Ø
-.dg_hata        = ±äÁ¿Ãû³ÆÌ«³¤¡£
-.dg_bilgi       = Ä¬ÈÏ±äÁ¿Ãû³ÆÉèÖÃÎª #s¡£
+.dg_baslik      = é»˜è®¤å˜é‡åç§°
+.dg_icerik_1    = {FFFFFF}æŒ‡å®šå¯¼å‡ºé¡¹ç›®æ—¶å°†æ¥æ”¶åˆ°çš„è¾“å‡ºå˜é‡åç§°ã€‚
+.dg_icerik_2    = {FFFFFF}å°†å±å¹•ç•™ç©ºä»¥è®¾ç½®é»˜è®¤å˜é‡åç§°ã€‚
+.dg_buton1      = æ›´æ”¹
+.dg_buton2      = è¿”å›
+.dg_hata        = å˜é‡åç§°å¤ªé•¿ã€‚
+.dg_bilgi       = é»˜è®¤å˜é‡åç§°è®¾ç½®ä¸º #sã€‚
 
 [Yeni]
-.yeni_baslik    = ĞÂ½¨
-.yeni_icerik    = Ô¤ÀÀÄ£ĞÍ£¨ÎïÌå¡¢³µÁ¾¡¢Æ¤·ô£©
-.yeni_btn1      = ´´½¨
-.yeni_btn2      = ¹Ø±Õ
-.yeni_textdraw  = ĞÂÎÄ±¾»æÖÆ
+.yeni_baslik    = æ–°å»º
+.yeni_icerik    = é¢„è§ˆæ¨¡å‹ï¼ˆç‰©ä½“ã€è½¦è¾†ã€çš®è‚¤ï¼‰
+.yeni_btn1      = åˆ›å»º
+.yeni_btn2      = å…³é—­
+.yeni_textdraw  = æ–°æ–‡æœ¬ç»˜åˆ¶
 
 [Liste]
-.liste_baslik   = ÎÄ±¾»æÖÆÁĞ±í [#d / #d]
-.liste_header1  = Ë÷Òı
-.liste_header2  = ±äÁ¿Ãû³Æ
-.liste_header3  = Ãû³Æ
-.liste_header4  = ÀàĞÍ
-.liste_icerik   = Ç°ÍùÒ³Ãæ
-.liste_icerik2  = ÖØĞÂÅÅĞòË÷Òı
-.liste_btn1     = Ñ¡Ôñ
-.liste_btn2     = ¹Ø±Õ
+.liste_baslik   = æ–‡æœ¬ç»˜åˆ¶åˆ—è¡¨ [#d / #d]
+.liste_header1  = ç´¢å¼•
+.liste_header2  = å˜é‡åç§°
+.liste_header3  = åç§°
+.liste_header4  = ç±»å‹
+.liste_icerik   = å‰å¾€é¡µé¢
+.liste_icerik2  = é‡æ–°æ’åºç´¢å¼•
+.liste_btn1     = é€‰æ‹©
+.liste_btn2     = å…³é—­
 
 [Liste Islem]
-.lislem_baslik  = Ñ¡Ïî
-.lislem_icerik1 = Ñ¡ÔñÎÄ±¾»æÖÆ
-.lislem_icerik2 = Ñ¡ÔñÎÄ±¾»æÖÆ£¨·½Ïò¼ü£©
-.lislem_icerik3 = É¾³ıÎÄ±¾»æÖÆ
-.lislem_icerik4 = ¿ËÂ¡ÎÄ±¾»æÖÆ
-.lislem_icerik5 = ¿ËÂ¡²¢Ñ¡ÔñÎÄ±¾»æÖÆ
-.lislem_icerik6 = ¸ü¸ÄÎÄ±¾»æÖÆË÷Òı
-.lislem_icerik7 = ¸ü¸Ä±äÁ¿Ãû³Æ
-.lislem_btn1    = Ñ¡Ôñ
-.lislem_btn2    = ·µ»Ø
+.lislem_baslik  = é€‰é¡¹
+.lislem_icerik1 = é€‰æ‹©æ–‡æœ¬ç»˜åˆ¶
+.lislem_icerik2 = é€‰æ‹©æ–‡æœ¬ç»˜åˆ¶ï¼ˆæ–¹å‘é”®ï¼‰
+.lislem_icerik3 = åˆ é™¤æ–‡æœ¬ç»˜åˆ¶
+.lislem_icerik4 = å…‹éš†æ–‡æœ¬ç»˜åˆ¶
+.lislem_icerik5 = å…‹éš†å¹¶é€‰æ‹©æ–‡æœ¬ç»˜åˆ¶
+.lislem_icerik6 = æ›´æ”¹æ–‡æœ¬ç»˜åˆ¶ç´¢å¼•
+.lislem_icerik7 = æ›´æ”¹å˜é‡åç§°
+.lislem_btn1    = é€‰æ‹©
+.lislem_btn2    = è¿”å›
 
 [Liste Islem Bilgi]
-.tdraw_sec      = ÎÄ±¾»æÖÆÒÑÑ¡Ôñ¡£Ë÷Òı£º#d
-.tdraw_sil      = ÎÄ±¾»æÖÆÒÑÉ¾³ı¡£Ë÷Òı£º#d
-.tdraw_kopyala  = ÎÄ±¾»æÖÆÒÑ¸´ÖÆ¡£Ë÷Òı£º#d
-.tdraw_kopyala2 = ÎÄ±¾»æÖÆÒÑ¸´ÖÆ²¢Ñ¡Ôñ¡£Ë÷Òı£º#d
+.tdraw_sec      = æ–‡æœ¬ç»˜åˆ¶å·²é€‰æ‹©ã€‚ç´¢å¼•ï¼š#d
+.tdraw_sil      = æ–‡æœ¬ç»˜åˆ¶å·²åˆ é™¤ã€‚ç´¢å¼•ï¼š#d
+.tdraw_kopyala  = æ–‡æœ¬ç»˜åˆ¶å·²å¤åˆ¶ã€‚ç´¢å¼•ï¼š#d
+.tdraw_kopyala2 = æ–‡æœ¬ç»˜åˆ¶å·²å¤åˆ¶å¹¶é€‰æ‹©ã€‚ç´¢å¼•ï¼š#d
 
 [Index Degistir]
-.idgstr_bslk    = ¸ü¸ÄË÷Òı
-.idgstr_icerik  = {ffffff}ÊäÈëÄúÒª¸ü¸ÄµÄË÷ÒıºÅ¡£{3498db}(0, #d)
-.idgstr_btn1    = ¸ü¸Ä
-.idgstr_btn2    = ¹Ø±Õ
-.idgstr_hata    = Ë÷ÒıºÅ²»ÕıÈ·¡£
-.idgstr_bilgi   = ÎÄ±¾»æÖÆµÄË÷ÒıºÅÒÑ¸ü¸Ä¡£ĞÂË÷ÒıºÅ£º#d
+.idgstr_bslk    = æ›´æ”¹ç´¢å¼•
+.idgstr_icerik  = {ffffff}è¾“å…¥æ‚¨è¦æ›´æ”¹çš„ç´¢å¼•å·ã€‚{3498db}(0, #d)
+.idgstr_btn1    = æ›´æ”¹
+.idgstr_btn2    = å…³é—­
+.idgstr_hata    = ç´¢å¼•å·ä¸æ­£ç¡®ã€‚
+.idgstr_bilgi   = æ–‡æœ¬ç»˜åˆ¶çš„ç´¢å¼•å·å·²æ›´æ”¹ã€‚æ–°ç´¢å¼•å·ï¼š#d
 
 [Degisken Adi]
-.degadi_bslk    = ±à¼­±äÁ¿Ãû³Æ
-.degadi_icrk_1  = {ff7979}×¢Òâ£º{FFFFFF}½«¿òÁô¿ÕÒÔÉ¾³ı±äÁ¿Ãû³Æ¡£
-.degadi_icrk_2  = {ffffff}ÊäÈëÄúÒªÓÃÓÚ´ËÎÄ±¾»æÖÆµÄ±äÁ¿Ãû³Æ¡£
-.degadi_btn1    = ¸ü¸Ä
-.degadi_btn2    = ·µ»Ø
-.degadi_hata    = ±äÁ¿Ãû³ÆÌ«³¤¡£
-.degadi_bilgi   = ±äÁ¿Ãû³ÆÉèÖÃÎª #s¡£
-.degadi_bilgi2  = ±äÁ¿Ãû³ÆÒÑÉ¾³ı¡£
+.degadi_bslk    = ç¼–è¾‘å˜é‡åç§°
+.degadi_icrk_1  = {ff7979}æ³¨æ„ï¼š{FFFFFF}å°†æ¡†ç•™ç©ºä»¥åˆ é™¤å˜é‡åç§°ã€‚
+.degadi_icrk_2  = {ffffff}è¾“å…¥æ‚¨è¦ç”¨äºæ­¤æ–‡æœ¬ç»˜åˆ¶çš„å˜é‡åç§°ã€‚
+.degadi_btn1    = æ›´æ”¹
+.degadi_btn2    = è¿”å›
+.degadi_hata    = å˜é‡åç§°å¤ªé•¿ã€‚
+.degadi_bilgi   = å˜é‡åç§°è®¾ç½®ä¸º #sã€‚
+.degadi_bilgi2  = å˜é‡åç§°å·²åˆ é™¤ã€‚
 
 [Depo]
-.depo_baslik    = ´æ´¢
-.depo_icerik_1  = ·Ö×é
-.depo_icerik_2  = »Ö¸´ÒÑÉ¾³ıµÄÎÄ±¾»æÖÆ
-.depo_btn_1     = Ñ¡Ôñ
-.depo_btn_2     = ¹Ø±Õ
+.depo_baslik    = å­˜å‚¨
+.depo_icerik_1  = åˆ†ç»„
+.depo_icerik_2  = æ¢å¤å·²åˆ é™¤çš„æ–‡æœ¬ç»˜åˆ¶
+.depo_btn_1     = é€‰æ‹©
+.depo_btn_2     = å…³é—­
 
 [Kopyala]
-.kopyala_bilgi  = ÎÄ±¾»æÖÆÒÑ¸´ÖÆ²¢Ñ¡Ôñ¡£Ë÷Òı£º#d
+.kopyala_bilgi  = æ–‡æœ¬ç»˜åˆ¶å·²å¤åˆ¶å¹¶é€‰æ‹©ã€‚ç´¢å¼•ï¼š#d
 
 [Sil]
-.sil_bilgi      = ÎÄ±¾»æÖÆÒÑÉ¾³ı¡£Ë÷Òı£º#d
+.sil_bilgi      = æ–‡æœ¬ç»˜åˆ¶å·²åˆ é™¤ã€‚ç´¢å¼•ï¼š#d
 
 [Boyut | Textsize | Lettersize]
-.btl_baslik     = ÊÖ¶¯±à¼­
-.btl_icrk_1     = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄĞÂÖµ¡£
-.btl_icrk_2     = {70a1ff}Ê¾Àı£º
-.btl_icrk_3     = {ffffff}10 20  »ò  10.0 20.0
-.btl_icrk_4     = {70a1ff}µ±Ç°Öµ£º
+.btl_baslik     = æ‰‹åŠ¨ç¼–è¾‘
+.btl_icrk_1     = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„æ–°å€¼ã€‚
+.btl_icrk_2     = {70a1ff}ç¤ºä¾‹ï¼š
+.btl_icrk_3     = {ffffff}10 20  æˆ–  10.0 20.0
+.btl_icrk_4     = {70a1ff}å½“å‰å€¼ï¼š
 .btl_icrk_5     = {eccc68}X: {FFFFFF}#.2f
 .btl_icrk_6     = {eccc68}Y: {FFFFFF}#.2f
-.btl_icrk_7     = {70a1ff}½öXÖµ£º
-.btl_icrk_8     = {ffffff}Öµ 0
-.btl_icrk_9     = {70a1ff}½öYÖµ£º
-.btl_icrk_10    = {ffffff}Öµ 0
-.btl_icrk_11    = {FFFFFF}ÊäÈë {ff7f50}0 0 {FFFFFF} ÒÔÒÆ³ıÎÄ±¾³ß´çÌØĞÔ¡£
-.btl_buton_1    = ¸üĞÂ
-.btl_buton_2    = ¹Ø±Õ
-.btl_hata_1     = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
-.btl_bilgi_1    = ÖµÒÑ¸üĞÂ¡£
+.btl_icrk_7     = {70a1ff}ä»…Xå€¼ï¼š
+.btl_icrk_8     = {ffffff}å€¼ 0
+.btl_icrk_9     = {70a1ff}ä»…Yå€¼ï¼š
+.btl_icrk_10    = {ffffff}å€¼ 0
+.btl_icrk_11    = {FFFFFF}è¾“å…¥ {ff7f50}0 0 {FFFFFF} ä»¥ç§»é™¤æ–‡æœ¬å°ºå¯¸ç‰¹æ€§ã€‚
+.btl_buton_1    = æ›´æ–°
+.btl_buton_2    = å…³é—­
+.btl_hata_1     = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
+.btl_bilgi_1    = å€¼å·²æ›´æ–°ã€‚
 
 [Metin]
-.metin_baslik   = ÎÄ±¾
-.metin_icerik   = {f1c40f}µ±Ç°ÎÄ±¾£º
-.metin_icerik2  = {ffffff}ÊäÈëÄúÒªÊ¹ÓÃµÄÎÄ±¾¡£
-.metin_buton1   = ¸ü¸Ä
-.metin_buton2   = ¹Ø±Õ
-.metin_hata     = Äú±ØĞëÖ¸¶¨Ò»¸öÎÄ±¾¡£
-.metin_bilgi    = ÎÄ±¾ÒÑ¸ü¸Ä¡£
+.metin_baslik   = æ–‡æœ¬
+.metin_icerik   = {f1c40f}å½“å‰æ–‡æœ¬ï¼š
+.metin_icerik2  = {ffffff}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„æ–‡æœ¬ã€‚
+.metin_buton1   = æ›´æ”¹
+.metin_buton2   = å…³é—­
+.metin_hata     = æ‚¨å¿…é¡»æŒ‡å®šä¸€ä¸ªæ–‡æœ¬ã€‚
+.metin_bilgi    = æ–‡æœ¬å·²æ›´æ”¹ã€‚
 
 [Outline | Shadow]
-.os_baslik      = ÊÖ¶¯±à¼­
-.os_icerik_1    = {f9ca24}µ±Ç°Öµ£º{FFFFFF}#d
-.os_icerik_2    = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÖµ¡£ÊäÈë {f9ca24}0 {FFFFFF}ÒÔÒÆ³ı¡£
-.os_buton_1     = ÉèÖÃ
-.os_buton_2     = ¹Ø±Õ
-.os_hata        = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
-.os_bilgi_1     = ÖµÒÑ¸üĞÂ¡£
+.os_baslik      = æ‰‹åŠ¨ç¼–è¾‘
+.os_icerik_1    = {f9ca24}å½“å‰å€¼ï¼š{FFFFFF}#d
+.os_icerik_2    = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„å€¼ã€‚è¾“å…¥ {f9ca24}0 {FFFFFF}ä»¥ç§»é™¤ã€‚
+.os_buton_1     = è®¾ç½®
+.os_buton_2     = å…³é—­
+.os_hata        = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
+.os_bilgi_1     = å€¼å·²æ›´æ–°ã€‚
 
 [Renk | BG | Box]
-.renk_baslik    = ÑÕÉ«
-.renk_icerik    = RGBA£¨Ê¹ÓÃ·½Ïò¼ü£©
-.renk_buton1    = Ñ¡Ôñ
-.renk_buton2    = ¹Ø±Õ
+.renk_baslik    = é¢œè‰²
+.renk_icerik    = RGBAï¼ˆä½¿ç”¨æ–¹å‘é”®ï¼‰
+.renk_buton1    = é€‰æ‹©
+.renk_buton2    = å…³é—­
 
 [Renk - Hex]
-.rhex_baslik    = ÑÕÉ«£ºÊ®Áù½øÖÆ
-.rhex_icerik_1  = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÑÕÉ«Ê®Áù½øÖÆ´úÂë¡£
-.rhex_icerik_2  = {badc58}Ê¾Àı£º
+.rhex_baslik    = é¢œè‰²ï¼šåå…­è¿›åˆ¶
+.rhex_icerik_1  = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„é¢œè‰²åå…­è¿›åˆ¶ä»£ç ã€‚
+.rhex_icerik_2  = {badc58}ç¤ºä¾‹ï¼š
 .rhex_icerik_3  = {FFFFFF}FFBE76
 .rhex_icerik_4  = {FFFFFF}#FFBE76
 .rhex_icerik_5  = {FFFFFF}0xFFBE76
 .rhex_icerik_6  = {FFFFFF}0xFFBE76FF
-.rhex_buton_1   = ¸ü¸Ä
-.rhex_buton_2   = ·µ»Ø
-.rhex_hata      = ÄúÊäÈëµÄÊ®Áù½øÖÆ´úÂë²»ÕıÈ·¡£
+.rhex_buton_1   = æ›´æ”¹
+.rhex_buton_2   = è¿”å›
+.rhex_hata      = æ‚¨è¾“å…¥çš„åå…­è¿›åˆ¶ä»£ç ä¸æ­£ç¡®ã€‚
 
 [Renk - RGB]
-.rgb_baslik     = ÑÕÉ«£ºRGB
-.rgb_icerik_1   = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÑÕÉ«RGB´úÂë¡£
-.rgb_icerik_2   = {badc58}Ê¾Àı£º
+.rgb_baslik     = é¢œè‰²ï¼šRGB
+.rgb_icerik_1   = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„é¢œè‰²RGBä»£ç ã€‚
+.rgb_icerik_2   = {badc58}ç¤ºä¾‹ï¼š
 .rgb_icerik_3   = {FFFFFF}66 135 245
 .rgb_icerik_4   = {FFFFFF}66, 135, 245
 .rgb_icerik_5   = {FFFFFF}rgb(66, 135, 245)
 .rgb_icerik_6   = {FFFFFF}rgb(66, 135, 245);
-.rgb_buton_1    = ¸ü¸Ä
-.rgb_buton_2    = ·µ»Ø
-.rgb_hata       = ÄúÊäÈëµÄRGB´úÂë²»ÕıÈ·¡£
+.rgb_buton_1    = æ›´æ”¹
+.rgb_buton_2    = è¿”å›
+.rgb_hata       = æ‚¨è¾“å…¥çš„RGBä»£ç ä¸æ­£ç¡®ã€‚
 
 [Renk - RGBA]
-.rgba_baslik    = ÑÕÉ«£ºRGBA
-.rgba_icerik_1  = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÑÕÉ«RGBA´úÂë¡£
-.rgba_icerik_2  = {badc58}Ê¾Àı£º
+.rgba_baslik    = é¢œè‰²ï¼šRGBA
+.rgba_icerik_1  = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„é¢œè‰²RGBAä»£ç ã€‚
+.rgba_icerik_2  = {badc58}ç¤ºä¾‹ï¼š
 .rgba_icerik_3  = {FFFFFF}66 135 245 255
 .rgba_icerik_4  = {FFFFFF}66, 135, 245, 255
 .rgba_icerik_5  = {FFFFFF}rgba(66, 135, 245, 255)
 .rgba_icerik_6  = {FFFFFF}rgba(66, 135, 245, 255);
-.rgba_buton_1   = ¸ü¸Ä
-.rgba_buton_2   = ·µ»Ø
-.rgba_hata      = ÄúÊäÈëµÄRGBA´úÂë²»ÕıÈ·¡£
+.rgba_buton_1   = æ›´æ”¹
+.rgba_buton_2   = è¿”å›
+.rgba_hata      = æ‚¨è¾“å…¥çš„RGBAä»£ç ä¸æ­£ç¡®ã€‚
 
 [Preview Models]
-.pmdls_buton_1  = Ñ¡Ôñ
-.pmdls_buton_2  = ¹Ø±Õ
-.pmdls_hata     = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
-.pmdls_bilgi_1  = ÖµÒÑ¸üĞÂ¡£
+.pmdls_buton_1  = é€‰æ‹©
+.pmdls_buton_2  = å…³é—­
+.pmdls_hata     = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
+.pmdls_bilgi_1  = å€¼å·²æ›´æ–°ã€‚
 
 [Preview Models Manuel]
-.pmdls_mbaslik  = ÊÖ¶¯±à¼­
-.pmdls_icerik_1 = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÖµ¡£
-.pmdls_icerik_2 = {badc58}µ±Ç°ÖµÎª£º{FFFFFF}#d
-.pmdls_icerik_3 = {badc58}µ±Ç°ÖµÎª£º{FFFFFF}#.2f
-.pmdls_buton_3  = ¸üĞÂ
-.pmdls_buton_4  = ¹Ø±Õ
+.pmdls_mbaslik  = æ‰‹åŠ¨ç¼–è¾‘
+.pmdls_icerik_1 = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„å€¼ã€‚
+.pmdls_icerik_2 = {badc58}å½“å‰å€¼ä¸ºï¼š{FFFFFF}#d
+.pmdls_icerik_3 = {badc58}å½“å‰å€¼ä¸ºï¼š{FFFFFF}#.2f
+.pmdls_buton_3  = æ›´æ–°
+.pmdls_buton_4  = å…³é—­
 
 [Back, Ileri Al]
-.gi_baslik      = ³·ÏúºÍÖØ×ö
-.gi_icerik_1    = Ñ¡ÔñÄúÒªÏÔÊ¾µÄË÷Òı¡£Ë÷Òı¿ÉÒÔ´Ó {ff7979}1 {ffffff}µ½ {ff7979}#%d
-.gi_buton_1     = ÏÔÊ¾
-.gi_buton_2     = ¹Ø±Õ
-.gi_hata        = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
+.gi_baslik      = æ’¤é”€å’Œé‡åš
+.gi_icerik_1    = é€‰æ‹©æ‚¨è¦æ˜¾ç¤ºçš„ç´¢å¼•ã€‚ç´¢å¼•å¯ä»¥ä» {ff7979}1 {ffffff}åˆ° {ff7979}#%d
+.gi_buton_1     = æ˜¾ç¤º
+.gi_buton_2     = å…³é—­
+.gi_hata        = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
 
 [Back, Ileri Al | Onay]
-.gio_baslik     = È·ÈÏ¸ü¸Ä
-.gio_icerik_1   = {FFFFFF}ÄúÈ·¶¨ÒªÈ·ÈÏÕâĞ©¸ü¸ÄÂğ£¿
-.gio_buton_1    = ÊÇ
-.gio_buton_2    = ·ñ
-.gio_bilgi_1    = ¸ü¸ÄÒÑ±£´æ¡£
-.gio_bilgi_2    = Ã»ÓĞ½øĞĞÈÎºÎ¸ü¸Ä¡£
+.gio_baslik     = ç¡®è®¤æ›´æ”¹
+.gio_icerik_1   = {FFFFFF}æ‚¨ç¡®å®šè¦ç¡®è®¤è¿™äº›æ›´æ”¹å—ï¼Ÿ
+.gio_buton_1    = æ˜¯
+.gio_buton_2    = å¦
+.gio_bilgi_1    = æ›´æ”¹å·²ä¿å­˜ã€‚
+.gio_bilgi_2    = æ²¡æœ‰è¿›è¡Œä»»ä½•æ›´æ”¹ã€‚
 
 [Silinenler]
-.s_baslik       = ÒÑÉ¾³ıµÄÎÄ±¾»æÖÆ [#d / #d]
-.s_header1      = Ãû³Æ
-.s_header2      = ÀàĞÍ
-.s_header3      = È«¾Ö / Íæ¼Ò
-.s_header4      = É¾³ıÈÕÆÚ
-.s_icerik1      = Ç°ÍùÒ³Ãæ
-.s_icerik2      = ²Á³ıËùÓĞÊı¾İ
-.s_icerik3      = »Ö¸´ËùÓĞÊı¾İ
-.s_buton1       = »Ö¸´
-.s_buton2       = ·µ»Ø
-.s_hata         = Î´ÕÒµ½ÒÑÉ¾³ıµÄÎÄ±¾»æÖÆ¡£
-.s_bilgi        = ÎÄ±¾»æÖÆÒÑ»Ö¸´¡£ĞÂË÷ÒıºÅ£º#d
+.s_baslik       = å·²åˆ é™¤çš„æ–‡æœ¬ç»˜åˆ¶ [#d / #d]
+.s_header1      = åç§°
+.s_header2      = ç±»å‹
+.s_header3      = å…¨å±€ / ç©å®¶
+.s_header4      = åˆ é™¤æ—¥æœŸ
+.s_icerik1      = å‰å¾€é¡µé¢
+.s_icerik2      = æ“¦é™¤æ‰€æœ‰æ•°æ®
+.s_icerik3      = æ¢å¤æ‰€æœ‰æ•°æ®
+.s_buton1       = æ¢å¤
+.s_buton2       = è¿”å›
+.s_hata         = æœªæ‰¾åˆ°å·²åˆ é™¤çš„æ–‡æœ¬ç»˜åˆ¶ã€‚
+.s_bilgi        = æ–‡æœ¬ç»˜åˆ¶å·²æ¢å¤ã€‚æ–°ç´¢å¼•å·ï¼š#d
 
 [Silinenler - Temizle]
-.st_baslik      = ²Á³ıËùÓĞÊı¾İ
-.st_icerik1     = {ff7f50}¾¯¸æ£º{FFFFFF}´Ë²Ù×÷½«É¾³ıÄúÉ¾³ıµÄËùÓĞÎÄ±¾»æÖÆµÄÊı¾İ¡£
-.st_icerik2     = {FFFFFF}È·ÈÏ´Ë²Ù×÷Âğ£¿
-.st_buton1      = ÊÇ
-.st_buton2      = ·ñ
-.st_bilgi       = ËùÓĞÊı¾İÒÑ²Á³ı¡£
+.st_baslik      = æ“¦é™¤æ‰€æœ‰æ•°æ®
+.st_icerik1     = {ff7f50}è­¦å‘Šï¼š{FFFFFF}æ­¤æ“ä½œå°†åˆ é™¤æ‚¨åˆ é™¤çš„æ‰€æœ‰æ–‡æœ¬ç»˜åˆ¶çš„æ•°æ®ã€‚
+.st_icerik2     = {FFFFFF}ç¡®è®¤æ­¤æ“ä½œå—ï¼Ÿ
+.st_buton1      = æ˜¯
+.st_buton2      = å¦
+.st_bilgi       = æ‰€æœ‰æ•°æ®å·²æ“¦é™¤ã€‚
 
 [Silinenler - Tum Verileri Back Yukle]
-.stgy_baslik    = »Ö¸´ËùÓĞÊı¾İ
-.stgy_icerik1   = {FFFFFF}ÄúÈ·¶¨Òª»Ö¸´ËùÓĞÊı¾İÂğ£¿
-.stgy_buton1    = ÊÇ
-.stgy_buton2    = ·ñ
-.stgy_bilgi     = ËùÓĞÊı¾İÒÑ»Ö¸´¡£×ÜÊı¾İ£º#d
+.stgy_baslik    = æ¢å¤æ‰€æœ‰æ•°æ®
+.stgy_icerik1   = {FFFFFF}æ‚¨ç¡®å®šè¦æ¢å¤æ‰€æœ‰æ•°æ®å—ï¼Ÿ
+.stgy_buton1    = æ˜¯
+.stgy_buton2    = å¦
+.stgy_bilgi     = æ‰€æœ‰æ•°æ®å·²æ¢å¤ã€‚æ€»æ•°æ®ï¼š#d
 
 [Gruplar]
-.grp_hata       = ´´½¨Ò»¸öÎÄ±¾»æÖÆÒÔÊ¹ÓÃ´Ë¹¦ÄÜ¡£
-.grp_baslik     = ·Ö×é
-.grp_icerik1    = {badc58}·Ö×é£º
-.grp_icerik2    = Ñ¡ÔñÒª·Ö×éµÄÎÄ±¾»æÖÆ
-.grp_icerik3    = ·Ö×éËùÓĞÎÄ±¾»æÖÆ
-.grp_icerik4    = ÖØÖÃËùÓĞ·Ö×éµÄÎÄ±¾»æÖÆ
-.grp_icerik5    = {badc58}¿ìËÙ·Ö×é£º
-.grp_icerik6    = ÆÕÍ¨ÎÄ±¾»æÖÆ
-.grp_icerik7    = ¾«Áé
-.grp_icerik8    = Ô¤ÀÀÄ£ĞÍ
-.grp_icerik9    = {badc58}¸´ÖÆ£º
-.grp_icerik10   = ¸´ÖÆ·Ö×éµÄÎÄ±¾»æÖÆ
-.grp_icerik11   = ¸´ÖÆ·Ö×éµÄÎÄ±¾»æÖÆ²¢Ñ¡Ôñ
-.grp_icerik12   = {badc58}É¾³ı£º
-.grp_icerik13   = É¾³ı·Ö×éµÄÎÄ±¾»æÖÆ
-.grp_icerik14   = {badc58}Î»ÖÃ£º
-.grp_icerik15   = ¸ü¸Ä·Ö×éÎÄ±¾»æÖÆµÄÎ»ÖÃ
-.grp_icerik16   = {badc58}³ß´ç£º
-.grp_icerik17   = ÎÄ±¾³ß´ç£¨ÆÕÍ¨ÎÄ±¾»æÖÆ£©
-.grp_icerik18   = ÎÄ±¾³ß´ç£¨¾«Áé£©
-.grp_icerik19   = ÎÄ±¾³ß´ç£¨Ô¤ÀÀÄ£ĞÍ£©
-.grp_icerik20   = ÎÄ±¾³ß´ç£¨¾«Áé£¬Ô¤ÀÀÄ£ĞÍ£©
-.grp_icerik21   = ÎÄ±¾³ß´ç£¨ÆÕÍ¨£¬¾«Áé£¬Ô¤ÀÀÄ£ĞÍ£©
-.grp_icerik22   = ×ÖÄ¸³ß´ç£¨ÆÕÍ¨ÎÄ±¾»æÖÆ£©
-.grp_icerik23   = {badc58}ÎÄ±¾£º
-.grp_icerik24   = ¸ü¸Ä·Ö×éÎÄ±¾»æÖÆµÄÎÄ±¾
-.grp_icerik25   = {badc58}ÎÄ±¾×ÖÌå£º
-.grp_icerik26   = ×ÖÌå 0
-.grp_icerik27   = ×ÖÌå 1
-.grp_icerik28   = ×ÖÌå 2
-.grp_icerik29   = ×ÖÌå 3
-.grp_icerik30   = {badc58}ÎÄ±¾¶ÔÆë£º
-.grp_icerik31   = ×ó¶ÔÆë
-.grp_icerik32   = ¾ÓÖĞ¶ÔÆë
-.grp_icerik33   = ÓÒ¶ÔÆë
-.grp_icerik34   = {badc58}ÎÄ±¾±ÈÀı£º
-.grp_icerik35   = ¿ª
-.grp_icerik36   = ¹Ø
-.grp_icerik37   = {badc58}ÂÖÀª & ÒõÓ°£º
-.grp_icerik38   = ÂÖÀª
-.grp_icerik39   = ÒõÓ°
-.grp_icerik40   = {badc58}ÑÕÉ«£º
-.grp_icerik41   = Ê®Áù½øÖÆ
+.grp_hata       = åˆ›å»ºä¸€ä¸ªæ–‡æœ¬ç»˜åˆ¶ä»¥ä½¿ç”¨æ­¤åŠŸèƒ½ã€‚
+.grp_baslik     = åˆ†ç»„
+.grp_icerik1    = {badc58}åˆ†ç»„ï¼š
+.grp_icerik2    = é€‰æ‹©è¦åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶
+.grp_icerik3    = åˆ†ç»„æ‰€æœ‰æ–‡æœ¬ç»˜åˆ¶
+.grp_icerik4    = é‡ç½®æ‰€æœ‰åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶
+.grp_icerik5    = {badc58}å¿«é€Ÿåˆ†ç»„ï¼š
+.grp_icerik6    = æ™®é€šæ–‡æœ¬ç»˜åˆ¶
+.grp_icerik7    = ç²¾çµ
+.grp_icerik8    = é¢„è§ˆæ¨¡å‹
+.grp_icerik9    = {badc58}å¤åˆ¶ï¼š
+.grp_icerik10   = å¤åˆ¶åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶
+.grp_icerik11   = å¤åˆ¶åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶å¹¶é€‰æ‹©
+.grp_icerik12   = {badc58}åˆ é™¤ï¼š
+.grp_icerik13   = åˆ é™¤åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶
+.grp_icerik14   = {badc58}ä½ç½®ï¼š
+.grp_icerik15   = æ›´æ”¹åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„ä½ç½®
+.grp_icerik16   = {badc58}å°ºå¯¸ï¼š
+.grp_icerik17   = æ–‡æœ¬å°ºå¯¸ï¼ˆæ™®é€šæ–‡æœ¬ç»˜åˆ¶ï¼‰
+.grp_icerik18   = æ–‡æœ¬å°ºå¯¸ï¼ˆç²¾çµï¼‰
+.grp_icerik19   = æ–‡æœ¬å°ºå¯¸ï¼ˆé¢„è§ˆæ¨¡å‹ï¼‰
+.grp_icerik20   = æ–‡æœ¬å°ºå¯¸ï¼ˆç²¾çµï¼Œé¢„è§ˆæ¨¡å‹ï¼‰
+.grp_icerik21   = æ–‡æœ¬å°ºå¯¸ï¼ˆæ™®é€šï¼Œç²¾çµï¼Œé¢„è§ˆæ¨¡å‹ï¼‰
+.grp_icerik22   = å­—æ¯å°ºå¯¸ï¼ˆæ™®é€šæ–‡æœ¬ç»˜åˆ¶ï¼‰
+.grp_icerik23   = {badc58}æ–‡æœ¬ï¼š
+.grp_icerik24   = æ›´æ”¹åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„æ–‡æœ¬
+.grp_icerik25   = {badc58}æ–‡æœ¬å­—ä½“ï¼š
+.grp_icerik26   = å­—ä½“ 0
+.grp_icerik27   = å­—ä½“ 1
+.grp_icerik28   = å­—ä½“ 2
+.grp_icerik29   = å­—ä½“ 3
+.grp_icerik30   = {badc58}æ–‡æœ¬å¯¹é½ï¼š
+.grp_icerik31   = å·¦å¯¹é½
+.grp_icerik32   = å±…ä¸­å¯¹é½
+.grp_icerik33   = å³å¯¹é½
+.grp_icerik34   = {badc58}æ–‡æœ¬æ¯”ä¾‹ï¼š
+.grp_icerik35   = å¼€
+.grp_icerik36   = å…³
+.grp_icerik37   = {badc58}è½®å»“ & é˜´å½±ï¼š
+.grp_icerik38   = è½®å»“
+.grp_icerik39   = é˜´å½±
+.grp_icerik40   = {badc58}é¢œè‰²ï¼š
+.grp_icerik41   = åå…­è¿›åˆ¶
 .grp_icerik42   = RGB
 .grp_icerik43   = RGBA
-.grp_icerik44   = Ô¤ÉèÑÕÉ«
-.grp_icerik45   = {badc58}·½¿ò£º
-.grp_icerik46   = ¿ª
-.grp_icerik47   = ¹Ø
-.grp_icerik48   = {badc58}¿ÉÑ¡£º
-.grp_icerik49   = ¿ª
-.grp_icerik50   = ¹Ø
-.grp_icerik51   = {badc58}È«¾Ö / Íæ¼Ò£º
-.grp_icerik52   = ÉèÖÃ·Ö×éÎÄ±¾»æÖÆÎªÈ«¾Ö
-.grp_icerik53   = ÉèÖÃ·Ö×éÎÄ±¾»æÖÆÎªÍæ¼Ò
-.grp_buton1     = Ñ¡Ôñ
-.grp_buton2     = ·µ»Ø
+.grp_icerik44   = é¢„è®¾é¢œè‰²
+.grp_icerik45   = {badc58}æ–¹æ¡†ï¼š
+.grp_icerik46   = å¼€
+.grp_icerik47   = å…³
+.grp_icerik48   = {badc58}å¯é€‰ï¼š
+.grp_icerik49   = å¼€
+.grp_icerik50   = å…³
+.grp_icerik51   = {badc58}å…¨å±€ / ç©å®¶ï¼š
+.grp_icerik52   = è®¾ç½®åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶ä¸ºå…¨å±€
+.grp_icerik53   = è®¾ç½®åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶ä¸ºç©å®¶
+.grp_buton1     = é€‰æ‹©
+.grp_buton2     = è¿”å›
 
 [Renk Modu]
-.renk_modu_1    = ÎÄ±¾ÑÕÉ«
-.renk_modu_2    = ±³¾° / ±ß¿òÑÕÉ«
-.renk_modu_3    = ·½¿òÑÕÉ«
+.renk_modu_1    = æ–‡æœ¬é¢œè‰²
+.renk_modu_2    = èƒŒæ™¯ / è¾¹æ¡†é¢œè‰²
+.renk_modu_3    = æ–¹æ¡†é¢œè‰²
 
 [Gruplar Hata | Bilgi]
-.grp_hata1      = Ã»ÓĞ·Ö×éµÄÎÄ±¾»æÖÆ¡£
-.grp_hata2      = ×éÖ®¼äÎ´ÕÒµ½ÎÄ±¾Ïî¡£
-.grp_bilgi1     = ËùÓĞÎÄ±¾»æÖÆÒÑ·Ö×é¡£
-.grp_bilgi2     = ËùÓĞÎÄ±¾»æÖÆÒÑ´Ó×éÖĞÒÆ³ı¡£
-.grp_bilgi3     = ÆÕÍ¨ÎÄ±¾»æÖÆÒÑ·Ö×é¡£
-.grp_bilgi4     = ¾«ÁéÎÄ±¾»æÖÆÒÑ·Ö×é¡£
-.grp_bilgi5     = Ô¤ÀÀÄ£ĞÍÎÄ±¾»æÖÆÒÑ·Ö×é¡£
-.grp_bilgi6     = ÒÑ¸´ÖÆ·Ö×éµÄÎÄ±¾»æÖÆ¡£×Ü¹²¸´ÖÆµÄÎÄ±¾»æÖÆ£º#d
-.grp_bilgi7     = ·Ö×éµÄÎÄ±¾»æÖÆÒÑ¸´ÖÆ²¢Ñ¡Ôñ¡£×Ü¹²¸´ÖÆµÄÎÄ±¾»æÖÆ£º#d
-.grp_bilgi8     = ËùÓĞ·Ö×éµÄÎÄ±¾»æÖÆÒÑÉ¾³ı¡£×Ü¹²É¾³ıµÄÎÄ±¾»æÖÆ£º#d
-.grp_bilgi9     = ÒÑ¸üĞÂËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄÎ»ÖÃ¡£
-.grp_bilgi10    = ÒÑ¸üĞÂËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄÎÄ±¾³ß´ç¡£
-.grp_bilgi11    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄÎÄ±¾¡£
-.grp_bilgi12    = ËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄ×ÖÌåÒÑ¸ü¸ÄÎª #d¡£
-.grp_bilgi13    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄ¶ÔÆë·½Ê½¡£
-.grp_bilgi14    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄ±ÈÀı¡£
-.grp_bilgi15    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄÑÕÉ«¡£
-.grp_bilgi16    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄ·½¿òÖµ¡£
-.grp_bilgi17    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄ¿ÉÑ¡Öµ¡£
-.grp_bilgi18    = ÒÑ¸ü¸ÄËùÓĞ·Ö×éÎÄ±¾»æÖÆµÄÈ«¾Ö / Íæ¼ÒÖµ¡£
+.grp_hata1      = æ²¡æœ‰åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶ã€‚
+.grp_hata2      = ç»„ä¹‹é—´æœªæ‰¾åˆ°æ–‡æœ¬é¡¹ã€‚
+.grp_bilgi1     = æ‰€æœ‰æ–‡æœ¬ç»˜åˆ¶å·²åˆ†ç»„ã€‚
+.grp_bilgi2     = æ‰€æœ‰æ–‡æœ¬ç»˜åˆ¶å·²ä»ç»„ä¸­ç§»é™¤ã€‚
+.grp_bilgi3     = æ™®é€šæ–‡æœ¬ç»˜åˆ¶å·²åˆ†ç»„ã€‚
+.grp_bilgi4     = ç²¾çµæ–‡æœ¬ç»˜åˆ¶å·²åˆ†ç»„ã€‚
+.grp_bilgi5     = é¢„è§ˆæ¨¡å‹æ–‡æœ¬ç»˜åˆ¶å·²åˆ†ç»„ã€‚
+.grp_bilgi6     = å·²å¤åˆ¶åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶ã€‚æ€»å…±å¤åˆ¶çš„æ–‡æœ¬ç»˜åˆ¶ï¼š#d
+.grp_bilgi7     = åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶å·²å¤åˆ¶å¹¶é€‰æ‹©ã€‚æ€»å…±å¤åˆ¶çš„æ–‡æœ¬ç»˜åˆ¶ï¼š#d
+.grp_bilgi8     = æ‰€æœ‰åˆ†ç»„çš„æ–‡æœ¬ç»˜åˆ¶å·²åˆ é™¤ã€‚æ€»å…±åˆ é™¤çš„æ–‡æœ¬ç»˜åˆ¶ï¼š#d
+.grp_bilgi9     = å·²æ›´æ–°æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„ä½ç½®ã€‚
+.grp_bilgi10    = å·²æ›´æ–°æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„æ–‡æœ¬å°ºå¯¸ã€‚
+.grp_bilgi11    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„æ–‡æœ¬ã€‚
+.grp_bilgi12    = æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„å­—ä½“å·²æ›´æ”¹ä¸º #dã€‚
+.grp_bilgi13    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„å¯¹é½æ–¹å¼ã€‚
+.grp_bilgi14    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„æ¯”ä¾‹ã€‚
+.grp_bilgi15    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„é¢œè‰²ã€‚
+.grp_bilgi16    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„æ–¹æ¡†å€¼ã€‚
+.grp_bilgi17    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„å¯é€‰å€¼ã€‚
+.grp_bilgi18    = å·²æ›´æ”¹æ‰€æœ‰åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„å…¨å±€ / ç©å®¶å€¼ã€‚
 
 [Gruplanacak Ogeler]
-.go_baslik      = ·Ö×é [#d / #d]
+.go_baslik      = åˆ†ç»„ [#d / #d]
 .go_header1     = ID
-.go_header2     = ±äÁ¿Ãû
-.go_header3     = ÄÚÈİ
-.go_header4     = ÒÑ·Ö×é£¿
-.go_header4_n   = ·ñ
-.go_header4_y   = ÊÇ
-.go_icerik1     = Ç°ÍùÒ³Ãæ
-.go_icerik2     = ·Ö×éÒ³Ãæ
-.go_icerik3     = È¡Ïû·Ö×éÒ³Ãæ
-.go_buton1      = Ñ¡Ôñ
-.go_buton2      = ·µ»Ø
+.go_header2     = å˜é‡å
+.go_header3     = å†…å®¹
+.go_header4     = å·²åˆ†ç»„ï¼Ÿ
+.go_header4_n   = å¦
+.go_header4_y   = æ˜¯
+.go_icerik1     = å‰å¾€é¡µé¢
+.go_icerik2     = åˆ†ç»„é¡µé¢
+.go_icerik3     = å–æ¶ˆåˆ†ç»„é¡µé¢
+.go_buton1      = é€‰æ‹©
+.go_buton2      = è¿”å›
 
 [Gruplama: Metin Degistir]
-.gmd_baslik     = ÎÄ±¾¸ü¸Ä
-.gmd_icerik     = {FFFFFF}ÊäÈë·Ö×éÏîÄ¿µÄĞÂÎÄ±¾¡£
-.gmd_buton1     = ¸ü¸Ä
-.gmd_buton2     = ·µ»Ø
-.gmd_hata       = ÎÄ±¾²»ÄÜÎª¿Õ¡£
+.gmd_baslik     = æ–‡æœ¬æ›´æ”¹
+.gmd_icerik     = {FFFFFF}è¾“å…¥åˆ†ç»„é¡¹ç›®çš„æ–°æ–‡æœ¬ã€‚
+.gmd_buton1     = æ›´æ”¹
+.gmd_buton2     = è¿”å›
+.gmd_hata       = æ–‡æœ¬ä¸èƒ½ä¸ºç©ºã€‚
 
 [Gruplama Outline]
-.goline_baslik  = ÂÖÀª
-.goline_icerik  = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÂÖÀªÖµ¡£
-.goline_buton1  = ¸ü¸Ä
-.goline_buton2  = ·µ»Ø
-.goline_bilgi   = ·Ö×éÎÄ±¾»æÖÆµÄÂÖÀªÖµÒÑÉèÖÃÎª #d¡£
-.goline_hata    = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
+.goline_baslik  = è½®å»“
+.goline_icerik  = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„è½®å»“å€¼ã€‚
+.goline_buton1  = æ›´æ”¹
+.goline_buton2  = è¿”å›
+.goline_bilgi   = åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„è½®å»“å€¼å·²è®¾ç½®ä¸º #dã€‚
+.goline_hata    = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
 
 [Gruplama Shadow]
-.gshdow_baslik  = ÒõÓ°
-.gshdow_icerik  = {FFFFFF}ÊäÈëÄúÒªÊ¹ÓÃµÄÒõÓ°Öµ¡£
-.gshdow_buton1  = ¸ü¸Ä
-.gshdow_buton2  = ·µ»Ø
-.gshdow_bilgi   = ·Ö×éÎÄ±¾»æÖÆµÄÒõÓ°ÖµÒÑÉèÖÃÎª #d¡£
-.gshdow_hata    = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
+.gshdow_baslik  = é˜´å½±
+.gshdow_icerik  = {FFFFFF}è¾“å…¥æ‚¨è¦ä½¿ç”¨çš„é˜´å½±å€¼ã€‚
+.gshdow_buton1  = æ›´æ”¹
+.gshdow_buton2  = è¿”å›
+.gshdow_bilgi   = åˆ†ç»„æ–‡æœ¬ç»˜åˆ¶çš„é˜´å½±å€¼å·²è®¾ç½®ä¸º #dã€‚
+.gshdow_hata    = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
 
 [Gruplama Offset Konum]
-.gko_baslik = Æ«ÒÆÖµ
-.gko_icrk_1 = {eccc68}Æ«ÒÆX: {FFFFFF}#.1f {eccc68}Æ«ÒÆY: {FFFFFF}#.1f
-.gko_icrk_2 = {70a1ff}½öÆ«ÒÆXÖµ£º{ffffff}Öµ 0
-.gko_icrk_3 = {70a1ff}½öÆ«ÒÆYÖµ£º{ffffff}0 Öµ
-.gko_buton_1 = ¸üĞÂ
-.gko_buton_2 = ¹Ø±Õ
-.gko_hata_1 = ÄúÊäÈëµÄÖµ²»ÕıÈ·¡£
+.gko_baslik = åç§»å€¼
+.gko_icrk_1 = {eccc68}åç§»X: {FFFFFF}#.1f {eccc68}åç§»Y: {FFFFFF}#.1f
+.gko_icrk_2 = {70a1ff}ä»…åç§»Xå€¼ï¼š{ffffff}å€¼ 0
+.gko_icrk_3 = {70a1ff}ä»…åç§»Yå€¼ï¼š{ffffff}0 å€¼
+.gko_buton_1 = æ›´æ–°
+.gko_buton_2 = å…³é—­
+.gko_hata_1 = æ‚¨è¾“å…¥çš„å€¼ä¸æ­£ç¡®ã€‚
