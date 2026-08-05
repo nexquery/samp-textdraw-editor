@@ -1,0 +1,476 @@
+###############################################
+#       Textdraw Editor - Language File
+#
+# Language: Chinese
+# Author:   root
+# Version:  1.5
+# Encoding: UTF-8
+###############################################
+
+[Dil Secimi]
+.editor_dil     = 你选择的语言是中文
+
+[Kisayollar]
+.kisayollar     = Usage:   [Arrow keys],   [SPACE key],   [N key],   [ENTER key]
+
+[Calisma Ortami]
+.co_baslik      = 您更喜欢什么？
+.co_icerik_1    = 颜色背景
+.co_icerik_2    = 生成玩家
+.co_buton_1     = 选择
+.co_mesaj_1     = 您选择了颜色背景。如果您的鼠标消失，请使用命令 {45aaf2}/mouse
+.co_mesaj_2     = 您选择了生成玩家。如果您的鼠标消失，请使用命令 {45aaf2}/mouse
+
+[Sayfaya Git]
+.sayfa_baslik   = 前往页面
+.sayfa_icerik   = {FFFFFF}页面编号应在 {ff7979}1 {FFFFFF}和 {ff7979}#d 之间
+.sayfa_btn1     = 下一页
+.sayfa_btn2     = 上一页
+.sayfa_hata     = 页面编号不正确。
+
+[Indexleri Yeniden S?rala]
+.iys_baslik     = 重新排序索引
+.iys_icerik_1   = {ffffff}如果您的索引像 {f1c40f}"0, 1, 2, 4"，将会被重新排序为 {f1c40f}"0, 1, 2, 3"
+.iys_icerik_2   = {e74c3c}警告：{ffffff}这将删除撤销和重做数据。您确定要执行此操作吗？
+.iys_buton_1    = 是
+.iys_buton_2    = 否
+.iys_bilgi      = 索引已重新排序。选择一个文本绘制来编辑您的文本绘制。
+
+[Proje]
+.proje_baslik   = 项目菜单
+.proje_icerik_1 = 新建项目
+.proje_icerik_2 = 加载项目
+.proje_icerik_3 = 导入文本绘制
+.proje_icerik_4 = 导出文本绘制
+.proje_icerik_5 = 关闭项目
+.proje_buton_1  = 选择
+.proje_buton_2  = 关闭
+
+[Proje Olustur]
+.po_baslik      = 新建项目
+.po_metin       = {ffffff}请输入要创建的项目名称：
+.po_buton_1     = 创建
+.po_buton_2     = 返回
+.po_hata_1      = 您未指定项目名称。
+.po_hata_2      = 项目名称太长。
+.po_hata_3      = 项目名称中有无效字符。
+.po_hata_4      = 已经存在一个同名项目。
+.po_hata_5      = 要创建新项目，请先关闭现有项目。
+.po_bilgi_1     = 项目 "#s" {FFFFFF}已创建。
+
+[Projeler]
+.pler_baslik    = 项目 [#d / #d]
+.pler_icerik_1  = 项目名称
+.pler_icerik_2  = 创建日期
+.pler_icerik_3  = 前往页面
+.pler_buton_1   = 选择
+.pler_buton_2   = 返回
+.pler_hata      = 未找到项目。
+
+[Proje Islemi]
+.pi_baslik      = 选项
+.pi_icerik_1    = 加载项目
+.pi_icerik_2    = 删除项目
+.pi_buton_1     = 选择
+.pi_buton_2     = 返回
+.pi_hata_1      = 此项目已加载。
+.pi_hata_2      = 要加载新项目，请先关闭现有项目。
+.pi_hata_3      = 由于未找到数据库文件，项目无法加载。
+.pi_bilgi       = 项目 "#s" {FFFFFF}已加载。[全局TD：#d，玩家TD：#d，总计：#d]
+.pi_uyari_bslk  = 删除项目
+.pi_uyari_icrk  = {FFFFFF}您确定要删除此项目吗？
+.pi_uyari_btn1  = 是
+.pi_uyari_btn2  = 否
+.pi_uyari_bilgi = 项目 "#s" 已删除。
+.pi_uyari_hata  = 您需要先关闭项目。
+
+[Ice Aktar]
+.ia_baslik      = 导入
+.ia_icerik_1    = {FFFFFF}请输入要导入的文件名。
+.ia_icerik_2    = {badc58}例如：{FFFFFF}phone.txt
+.ia_btn1        = 导入
+.ia_btn2        = 返回
+.ia_hata_1      = 您需要创建项目后才能导入文本绘制。
+.ia_hata_2      = 您未输入要导入的文件名。
+.ia_hata_3      = 未找到名为 "#s" 的文件。
+.ia_hata_4      = 由于达到文本绘制限制，导入中断。
+.ia_hata_5      = 未找到要添加的文本绘制。
+.ia_bilgi       = 文件 "#s" 已导入。[全局TD：#d，玩家TD：#d，总计：#d]
+
+[Disa Aktar]
+.da_baslik      = 导出
+.da_icerik_1    = {FFFFFF}请输入要导出的文件名。
+.da_icerik_2    = 如果您未指定文件名，输出将为 "#s.txt"。
+.da_btn1        = 导出
+.da_btn2        = 返回
+.da_hata        = 您未创建任何文本绘制。
+.da_hata2       = 您必须创建或加载项目才能进行导出。
+.da_bilgi       = 项目 "#s.txt" 已导出。[全局TD：#d，玩家TD：#d，总计：#d]
+
+[Projeyi Close]
+.pk_hata        = 要关闭项目，您必须先加载一个项目。
+.pk_bilgi       = 项目 #s 已成功关闭。
+
+[Ayarlar]
+.ayar_baslik    = 设置
+.ayar_header_1  = #
+.ayar_header_2  = 值
+.ayar_icerik_1  = 小时
+.ayar_icerik_2  = HUD 位置
+.ayar_icerik_3  = 全局 TD 默认名称
+.ayar_icerik_4  = 玩家 TD 默认名称
+.ayar_buton1    = 选择
+.ayar_buton2    = 关闭
+
+[Saat]
+.saat_baslik    = 小时
+.saat_buton1    = 选择
+.saat_buton2    = 返回
+.saat_bilgi     = 游戏内时间设定为 #02d:00。
+
+[Hud Konumu]
+.hkonum_bilgi   = HUD 位置已成功更改。
+
+[Degisken - Global | Player]
+.dg_baslik      = 默认变量名称
+.dg_icerik_1    = {FFFFFF}指定导出项目时将接收到的输出变量名称。
+.dg_icerik_2    = {FFFFFF}将屏幕留空以设置默认变量名称。
+.dg_buton1      = 更改
+.dg_buton2      = 返回
+.dg_hata        = 变量名称太长。
+.dg_bilgi       = 默认变量名称设置为 #s。
+
+[Yeni]
+.yeni_baslik    = 新建
+.yeni_icerik    = 预览模型（物体、车辆、皮肤）
+.yeni_btn1      = 创建
+.yeni_btn2      = 关闭
+.yeni_textdraw  = 新文本绘制
+
+[Liste]
+.liste_baslik   = 文本绘制列表 [#d / #d]
+.liste_header1  = 索引
+.liste_header2  = 变量名称
+.liste_header3  = 名称
+.liste_header4  = 类型
+.liste_icerik   = 前往页面
+.liste_icerik2  = 重新排序索引
+.liste_btn1     = 选择
+.liste_btn2     = 关闭
+
+[Liste Islem]
+.lislem_baslik  = 选项
+.lislem_icerik1 = 选择文本绘制
+.lislem_icerik2 = 选择文本绘制（方向键）
+.lislem_icerik3 = 删除文本绘制
+.lislem_icerik4 = 克隆文本绘制
+.lislem_icerik5 = 克隆并选择文本绘制
+.lislem_icerik6 = 更改文本绘制索引
+.lislem_icerik7 = 更改变量名称
+.lislem_btn1    = 选择
+.lislem_btn2    = 返回
+
+[Liste Islem Bilgi]
+.tdraw_sec      = 文本绘制已选择。索引：#d
+.tdraw_sil      = 文本绘制已删除。索引：#d
+.tdraw_kopyala  = 文本绘制已复制。索引：#d
+.tdraw_kopyala2 = 文本绘制已复制并选择。索引：#d
+
+[Index Degistir]
+.idgstr_bslk    = 更改索引
+.idgstr_icerik  = {ffffff}输入您要更改的索引号。{3498db}(0, #d)
+.idgstr_btn1    = 更改
+.idgstr_btn2    = 关闭
+.idgstr_hata    = 索引号不正确。
+.idgstr_bilgi   = 文本绘制的索引号已更改。新索引号：#d
+
+[Degisken Adi]
+.degadi_bslk    = 编辑变量名称
+.degadi_icrk_1  = {ff7979}注意：{FFFFFF}将框留空以删除变量名称。
+.degadi_icrk_2  = {ffffff}输入您要用于此文本绘制的变量名称。
+.degadi_btn1    = 更改
+.degadi_btn2    = 返回
+.degadi_hata    = 变量名称太长。
+.degadi_bilgi   = 变量名称设置为 #s。
+.degadi_bilgi2  = 变量名称已删除。
+
+[Depo]
+.depo_baslik    = 存储
+.depo_icerik_1  = 分组
+.depo_icerik_2  = 恢复已删除的文本绘制
+.depo_btn_1     = 选择
+.depo_btn_2     = 关闭
+
+[Kopyala]
+.kopyala_bilgi  = 文本绘制已复制并选择。索引：#d
+
+[Sil]
+.sil_bilgi      = 文本绘制已删除。索引：#d
+
+[Boyut | Textsize | Lettersize]
+.btl_baslik     = 手动编辑
+.btl_icrk_1     = {FFFFFF}输入您要使用的新值。
+.btl_icrk_2     = {70a1ff}示例：
+.btl_icrk_3     = {ffffff}10 20  或  10.0 20.0
+.btl_icrk_4     = {70a1ff}当前值：
+.btl_icrk_5     = {eccc68}X: {FFFFFF}#.2f
+.btl_icrk_6     = {eccc68}Y: {FFFFFF}#.2f
+.btl_icrk_7     = {70a1ff}仅X值：
+.btl_icrk_8     = {ffffff}值 0
+.btl_icrk_9     = {70a1ff}仅Y值：
+.btl_icrk_10    = {ffffff}值 0
+.btl_icrk_11    = {FFFFFF}输入 {ff7f50}0 0 {FFFFFF} 以移除文本尺寸特性。
+.btl_buton_1    = 更新
+.btl_buton_2    = 关闭
+.btl_hata_1     = 您输入的值不正确。
+.btl_bilgi_1    = 值已更新。
+
+[Metin]
+.metin_baslik   = 文本
+.metin_icerik   = {f1c40f}当前文本：
+.metin_icerik2  = {ffffff}输入您要使用的文本。
+.metin_buton1   = 更改
+.metin_buton2   = 关闭
+.metin_hata     = 您必须指定一个文本。
+.metin_bilgi    = 文本已更改。
+
+[Outline | Shadow]
+.os_baslik      = 手动编辑
+.os_icerik_1    = {f9ca24}当前值：{FFFFFF}#d
+.os_icerik_2    = {FFFFFF}输入您要使用的值。输入 {f9ca24}0 {FFFFFF}以移除。
+.os_buton_1     = 设置
+.os_buton_2     = 关闭
+.os_hata        = 您输入的值不正确。
+.os_bilgi_1     = 值已更新。
+
+[Renk | BG | Box]
+.renk_baslik    = 颜色
+.renk_icerik    = RGBA（使用方向键）
+.renk_buton1    = 选择
+.renk_buton2    = 关闭
+
+[Renk - Hex]
+.rhex_baslik    = 颜色：十六进制
+.rhex_icerik_1  = {FFFFFF}输入您要使用的颜色十六进制代码。
+.rhex_icerik_2  = {badc58}示例：
+.rhex_icerik_3  = {FFFFFF}FFBE76
+.rhex_icerik_4  = {FFFFFF}#FFBE76
+.rhex_icerik_5  = {FFFFFF}0xFFBE76
+.rhex_icerik_6  = {FFFFFF}0xFFBE76FF
+.rhex_buton_1   = 更改
+.rhex_buton_2   = 返回
+.rhex_hata      = 您输入的十六进制代码不正确。
+
+[Renk - RGB]
+.rgb_baslik     = 颜色：RGB
+.rgb_icerik_1   = {FFFFFF}输入您要使用的颜色RGB代码。
+.rgb_icerik_2   = {badc58}示例：
+.rgb_icerik_3   = {FFFFFF}66 135 245
+.rgb_icerik_4   = {FFFFFF}66, 135, 245
+.rgb_icerik_5   = {FFFFFF}rgb(66, 135, 245)
+.rgb_icerik_6   = {FFFFFF}rgb(66, 135, 245);
+.rgb_buton_1    = 更改
+.rgb_buton_2    = 返回
+.rgb_hata       = 您输入的RGB代码不正确。
+
+[Renk - RGBA]
+.rgba_baslik    = 颜色：RGBA
+.rgba_icerik_1  = {FFFFFF}输入您要使用的颜色RGBA代码。
+.rgba_icerik_2  = {badc58}示例：
+.rgba_icerik_3  = {FFFFFF}66 135 245 255
+.rgba_icerik_4  = {FFFFFF}66, 135, 245, 255
+.rgba_icerik_5  = {FFFFFF}rgba(66, 135, 245, 255)
+.rgba_icerik_6  = {FFFFFF}rgba(66, 135, 245, 255);
+.rgba_buton_1   = 更改
+.rgba_buton_2   = 返回
+.rgba_hata      = 您输入的RGBA代码不正确。
+
+[Preview Models]
+.pmdls_buton_1  = 选择
+.pmdls_buton_2  = 关闭
+.pmdls_hata     = 您输入的值不正确。
+.pmdls_bilgi_1  = 值已更新。
+
+[Preview Models Manuel]
+.pmdls_mbaslik  = 手动编辑
+.pmdls_icerik_1 = {FFFFFF}输入您要使用的值。
+.pmdls_icerik_2 = {badc58}当前值为：{FFFFFF}#d
+.pmdls_icerik_3 = {badc58}当前值为：{FFFFFF}#.2f
+.pmdls_buton_3  = 更新
+.pmdls_buton_4  = 关闭
+
+[Back, Ileri Al]
+.gi_baslik      = 撤销和重做
+.gi_icerik_1    = 选择您要显示的索引。索引可以从 {ff7979}1 {ffffff}到 {ff7979}#%d
+.gi_buton_1     = 显示
+.gi_buton_2     = 关闭
+.gi_hata        = 您输入的值不正确。
+
+[Back, Ileri Al | Onay]
+.gio_baslik     = 确认更改
+.gio_icerik_1   = {FFFFFF}您确定要确认这些更改吗？
+.gio_buton_1    = 是
+.gio_buton_2    = 否
+.gio_bilgi_1    = 更改已保存。
+.gio_bilgi_2    = 没有进行任何更改。
+
+[Silinenler]
+.s_baslik       = 已删除的文本绘制 [#d / #d]
+.s_header1      = 名称
+.s_header2      = 类型
+.s_header3      = 全局 / 玩家
+.s_header4      = 删除日期
+.s_icerik1      = 前往页面
+.s_icerik2      = 擦除所有数据
+.s_icerik3      = 恢复所有数据
+.s_buton1       = 恢复
+.s_buton2       = 返回
+.s_hata         = 未找到已删除的文本绘制。
+.s_bilgi        = 文本绘制已恢复。新索引号：#d
+
+[Silinenler - Temizle]
+.st_baslik      = 擦除所有数据
+.st_icerik1     = {ff7f50}警告：{FFFFFF}此操作将删除您删除的所有文本绘制的数据。
+.st_icerik2     = {FFFFFF}确认此操作吗？
+.st_buton1      = 是
+.st_buton2      = 否
+.st_bilgi       = 所有数据已擦除。
+
+[Silinenler - Tum Verileri Back Yukle]
+.stgy_baslik    = 恢复所有数据
+.stgy_icerik1   = {FFFFFF}您确定要恢复所有数据吗？
+.stgy_buton1    = 是
+.stgy_buton2    = 否
+.stgy_bilgi     = 所有数据已恢复。总数据：#d
+
+[Gruplar]
+.grp_hata       = 创建一个文本绘制以使用此功能。
+.grp_baslik     = 分组
+.grp_icerik1    = {badc58}分组：
+.grp_icerik2    = 选择要分组的文本绘制
+.grp_icerik3    = 分组所有文本绘制
+.grp_icerik4    = 重置所有分组的文本绘制
+.grp_icerik5    = {badc58}快速分组：
+.grp_icerik6    = 普通文本绘制
+.grp_icerik7    = 精灵
+.grp_icerik8    = 预览模型
+.grp_icerik9    = {badc58}复制：
+.grp_icerik10   = 复制分组的文本绘制
+.grp_icerik11   = 复制分组的文本绘制并选择
+.grp_icerik12   = {badc58}删除：
+.grp_icerik13   = 删除分组的文本绘制
+.grp_icerik14   = {badc58}位置：
+.grp_icerik15   = 更改分组文本绘制的位置
+.grp_icerik16   = {badc58}尺寸：
+.grp_icerik17   = 文本尺寸（普通文本绘制）
+.grp_icerik18   = 文本尺寸（精灵）
+.grp_icerik19   = 文本尺寸（预览模型）
+.grp_icerik20   = 文本尺寸（精灵，预览模型）
+.grp_icerik21   = 文本尺寸（普通，精灵，预览模型）
+.grp_icerik22   = 字母尺寸（普通文本绘制）
+.grp_icerik23   = {badc58}文本：
+.grp_icerik24   = 更改分组文本绘制的文本
+.grp_icerik25   = {badc58}文本字体：
+.grp_icerik26   = 字体 0
+.grp_icerik27   = 字体 1
+.grp_icerik28   = 字体 2
+.grp_icerik29   = 字体 3
+.grp_icerik30   = {badc58}文本对齐：
+.grp_icerik31   = 左对齐
+.grp_icerik32   = 居中对齐
+.grp_icerik33   = 右对齐
+.grp_icerik34   = {badc58}文本比例：
+.grp_icerik35   = 开
+.grp_icerik36   = 关
+.grp_icerik37   = {badc58}轮廓 & 阴影：
+.grp_icerik38   = 轮廓
+.grp_icerik39   = 阴影
+.grp_icerik40   = {badc58}颜色：
+.grp_icerik41   = 十六进制
+.grp_icerik42   = RGB
+.grp_icerik43   = RGBA
+.grp_icerik44   = 预设颜色
+.grp_icerik45   = {badc58}方框：
+.grp_icerik46   = 开
+.grp_icerik47   = 关
+.grp_icerik48   = {badc58}可选：
+.grp_icerik49   = 开
+.grp_icerik50   = 关
+.grp_icerik51   = {badc58}全局 / 玩家：
+.grp_icerik52   = 设置分组文本绘制为全局
+.grp_icerik53   = 设置分组文本绘制为玩家
+.grp_buton1     = 选择
+.grp_buton2     = 返回
+
+[Renk Modu]
+.renk_modu_1    = 文本颜色
+.renk_modu_2    = 背景 / 边框颜色
+.renk_modu_3    = 方框颜色
+
+[Gruplar Hata | Bilgi]
+.grp_hata1      = 没有分组的文本绘制。
+.grp_hata2      = 组之间未找到文本项。
+.grp_bilgi1     = 所有文本绘制已分组。
+.grp_bilgi2     = 所有文本绘制已从组中移除。
+.grp_bilgi3     = 普通文本绘制已分组。
+.grp_bilgi4     = 精灵文本绘制已分组。
+.grp_bilgi5     = 预览模型文本绘制已分组。
+.grp_bilgi6     = 已复制分组的文本绘制。总共复制的文本绘制：#d
+.grp_bilgi7     = 分组的文本绘制已复制并选择。总共复制的文本绘制：#d
+.grp_bilgi8     = 所有分组的文本绘制已删除。总共删除的文本绘制：#d
+.grp_bilgi9     = 已更新所有分组文本绘制的位置。
+.grp_bilgi10    = 已更新所有分组文本绘制的文本尺寸。
+.grp_bilgi11    = 已更改所有分组文本绘制的文本。
+.grp_bilgi12    = 所有分组文本绘制的字体已更改为 #d。
+.grp_bilgi13    = 已更改所有分组文本绘制的对齐方式。
+.grp_bilgi14    = 已更改所有分组文本绘制的比例。
+.grp_bilgi15    = 已更改所有分组文本绘制的颜色。
+.grp_bilgi16    = 已更改所有分组文本绘制的方框值。
+.grp_bilgi17    = 已更改所有分组文本绘制的可选值。
+.grp_bilgi18    = 已更改所有分组文本绘制的全局 / 玩家值。
+
+[Gruplanacak Ogeler]
+.go_baslik      = 分组 [#d / #d]
+.go_header1     = ID
+.go_header2     = 变量名
+.go_header3     = 内容
+.go_header4     = 已分组？
+.go_header4_n   = 否
+.go_header4_y   = 是
+.go_icerik1     = 前往页面
+.go_icerik2     = 分组页面
+.go_icerik3     = 取消分组页面
+.go_buton1      = 选择
+.go_buton2      = 返回
+
+[Gruplama: Metin Degistir]
+.gmd_baslik     = 文本更改
+.gmd_icerik     = {FFFFFF}输入分组项目的新文本。
+.gmd_buton1     = 更改
+.gmd_buton2     = 返回
+.gmd_hata       = 文本不能为空。
+
+[Gruplama Outline]
+.goline_baslik  = 轮廓
+.goline_icerik  = {FFFFFF}输入您要使用的轮廓值。
+.goline_buton1  = 更改
+.goline_buton2  = 返回
+.goline_bilgi   = 分组文本绘制的轮廓值已设置为 #d。
+.goline_hata    = 您输入的值不正确。
+
+[Gruplama Shadow]
+.gshdow_baslik  = 阴影
+.gshdow_icerik  = {FFFFFF}输入您要使用的阴影值。
+.gshdow_buton1  = 更改
+.gshdow_buton2  = 返回
+.gshdow_bilgi   = 分组文本绘制的阴影值已设置为 #d。
+.gshdow_hata    = 您输入的值不正确。
+
+[Gruplama Offset Konum]
+.gko_baslik = 偏移值
+.gko_icrk_1 = {eccc68}偏移X: {FFFFFF}#.1f {eccc68}偏移Y: {FFFFFF}#.1f
+.gko_icrk_2 = {70a1ff}仅偏移X值：{ffffff}值 0
+.gko_icrk_3 = {70a1ff}仅偏移Y值：{ffffff}0 值
+.gko_buton_1 = 更新
+.gko_buton_2 = 关闭
+.gko_hata_1 = 您输入的值不正确。
