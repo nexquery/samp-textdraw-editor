@@ -6,3 +6,4 @@ vn.txt = Vietnamese
 pt-br.txt = Português
 sr.txt = Serbian
 es.txt = Español
+zh.txt = Chinese
